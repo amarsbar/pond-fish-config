@@ -72,7 +72,6 @@ alias l.="eza -a | grep -e '^\.'"                                     # show onl
 
 # Common use
 alias grubup="sudo grub-mkconfig -o /boot/grub/grub.cfg"
-alias fixpacman="sudo rm /var/lib/pacman/db.lck"
 alias tarnow='tar -acf '
 alias untar='tar -zxvf '
 alias wget='wget -c '
