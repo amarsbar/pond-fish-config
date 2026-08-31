@@ -92,9 +92,17 @@ alias big="expac -H M '%m\t%n' | sort -h | nl"              # Sort installed pac
 alias gitpkg='pacman -Q | grep -i "\-git" | wc -l'          # List amount of -git packages
 alias update='sudo pacman -Syu'
 
-# Help people new to Arch
-alias apt='man pacman'
-alias apt-get='man pacman'
+# Help beginners
+function apt
+  gum style \
+    --border normal \
+    --margin 1 \
+    --padding '1 2' \
+    --border-foreground '#CBE25B' \
+    'Use install <package> in the launcher or run pm in the terminal to install packages on Pond'
+  and pm $argv
+end
+alias apt-get='apt'
 alias tb='nc termbin.com 9999'
 
 # Cleanup orphaned packages
