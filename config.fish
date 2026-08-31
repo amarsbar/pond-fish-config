@@ -1,4 +1,4 @@
-source /usr/share/cachyos-fish-config/cachyos-config.fish
+source /usr/share/pond-fish-config/pond-config.fish
 
 # overwrite greeting
 # potentially disabling fastfetch

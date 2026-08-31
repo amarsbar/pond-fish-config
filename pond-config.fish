@@ -1,5 +1,5 @@
 ﻿## Source from conf.d before our fish config
-source /usr/share/cachyos-fish-config/conf.d/done.fish
+source /usr/share/pond-fish-config/conf.d/done.fish
 
 ## Set values
 ## Run fastfetch as welcome message
@@ -103,10 +103,7 @@ alias egrep='egrep --color=auto'
 alias hw='hwinfo --short'                                   # Hardware Info
 alias big="expac -H M '%m\t%n' | sort -h | nl"              # Sort installed packages according to size in MB
 alias gitpkg='pacman -Q | grep -i "\-git" | wc -l'          # List amount of -git packages
-alias update='sudo cachyos-rate-mirrors && sudo pacman -Syu'
-
-# Get fastest mirrors
-alias mirror="sudo cachyos-rate-mirrors"
+alias update='sudo pacman -Syu'
 
 # Help people new to Arch
 alias apt='man pacman'
